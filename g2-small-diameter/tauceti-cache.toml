@@ -1,0 +1,10 @@
+# Lake system configuration naming Tau Ceti's public build cache (anonymous reads).
+# Copied from the endpoints in TauCetiTools `lake-cache-get.sh` / `lake-cache-services.sh`.
+# Use:  LAKE_CONFIG=tauceti-cache.toml lake cache get --package=TauCeti \
+#         --service tauceti-public --repo TauCetiProject/TauCeti
+cache.defaultService = "tauceti-public"
+[[cache.service]]
+name = "tauceti-public"
+kind = "s3"
+artifactEndpoint = "https://cache.taucetiproject.org/artifacts"
+revisionEndpoint = "https://cache.taucetiproject.org/revisions"

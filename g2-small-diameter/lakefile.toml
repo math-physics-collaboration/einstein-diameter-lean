@@ -1,0 +1,21 @@
+name = "EinsteinSmallDiameter"
+defaultTargets = ["EinsteinSmallDiameter"]
+
+# Tau Ceti: a Lean library on top of Mathlib (Apache-2.0).
+# Pinned to the commit of 27 November 2026 that this project was developed against.
+[[require]]
+name = "TauCeti"
+git = "https://github.com/TauCetiProject/TauCeti"
+rev = "0be4294580a29a23dc04f8d6dc5c80ba83a11ea5"
+
+# Same Mathlib commit as Tau Ceti's own lake-manifest.json at that revision.
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "31ce06eaadf4a200c0e1407c5f10953cf606b8f8"
+
+[[lean_lib]]
+name = "EinsteinSmallDiameter"
+# Our files are ordinary (non-module) Lean files importing Mathlib and Tau Ceti. Without this,
+# Lake logs one warning per import PATH and stores them in every .trace file.
+allowNonModules = true

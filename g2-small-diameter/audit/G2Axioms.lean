@@ -1,0 +1,9 @@
+import EinsteinSmallDiameter.G2Export.Final
+
+#print axioms EinsteinSmallDiameter.G2Export.targetG2
+#print axioms EinsteinSmallDiameter.G2Export.target_of_targetG2
+#print axioms EinsteinSmallDiameter.G2Export.ricci_eq_of_g2
+#print axioms EinsteinSmallDiameter.G2Export.inner_eq_formInner_g2
+#check @EinsteinSmallDiameter.G2Export.targetG2
+#check @EinsteinSmallDiameter.G2Export.target_of_targetG2
+#print EinsteinSmallDiameter.ClosedNearlyParallelG2Manifold
