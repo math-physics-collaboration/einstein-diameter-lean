@@ -3,7 +3,7 @@
 This repository contains the Lean 4 sources of the formal proof announced in
 
 > Eigenvalue Gaps Collaboration, *Collapsing Einstein spaces, spectral gaps and scale separation*
-> (2026), arXiv:XXXX.XXXXX.
+> (2026), arXiv:2612.27348.
 
 For the mathematical and physical context, for the authors, and for how the proof was produced
 (including the role of AI assistance), see that Letter.

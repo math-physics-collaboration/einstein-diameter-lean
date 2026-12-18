@@ -3,7 +3,7 @@
 A Lake project with the Lean 4 formal proof of the theorem of
 
 > Eigenvalue Gaps Collaboration, *Collapsing Einstein spaces, spectral gaps and scale separation*
-> (2026), arXiv:XXXX.XXXXX.
+> (2026), arXiv:2612.27348.
 
 Toolchain: Lean `v4.37.0-rc1`. Dependencies, pinned in `lakefile.toml` and `lake-manifest.json`:
 [Mathlib](https://github.com/leanprover-community/mathlib4) at commit `31ce06ea` and
