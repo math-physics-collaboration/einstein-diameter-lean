@@ -1,12 +1,12 @@
 <p align="center">
-  <img src="assets/egaps-logo.png" alt="EGAPS, the Eigenvalue Gaps Collaboration" width="480">
+  <img src="assets/egaps-logo.png" alt="EGAPS collaboration" width="480">
 </p>
 
 # Lean 4 formalization of closed Einstein seven-manifolds with arbitrarily small diameter
 
 This repository contains the Lean 4 sources of the formal proof announced in
 
-> Eigenvalue Gaps Collaboration, *Collapsing Einstein spaces, spectral gaps and scale separation*
+> EGAPS Collaboration, *Collapsing Einstein spaces, spectral gaps and scale separation*
 > (2026), arXiv:2612.27348.
 
 For the mathematical and physical context, for the authors, and for how the proof was produced
@@ -27,5 +27,5 @@ For the mathematical and physical context, for the authors, and for how the proo
   files, the proof (1,897 files, about 344,000 lines) and two files that print the axioms of the
   final theorems. Its [`README`](g2-small-diameter/README.md) gives the precise statement, what a
   reader has to check to verify the result independently, and how to build it.
-- [`assets/`](assets/): the logo of the Eigenvalue Gaps Collaboration (EGAPS).
+- [`assets/`](assets/): the logo of the EGAPS collaboration.
 - [`LICENSE`](LICENSE): Apache License 2.0. Copyright 2026 the authors of the Letter cited above.
